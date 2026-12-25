@@ -1,5 +1,4 @@
-SUBDIRS = src
-DIST_SUBDIRS = $(SUBDIRS) libtest tests
+SUBDIRS = src tests
 EXTRA_DIST = \
 	README \
 	NEWS \
@@ -8,7 +7,6 @@ EXTRA_DIST = \
 	ChangeLog \
 	.tarball-version \
 	build-aux/valgrind \
-	$(LIBTEST_RUNTEST) \
 	build-aux/genchangelog \
 	build-aux/update-license-comments \
 	build-aux/git-version-gen
@@ -38,10 +36,6 @@ vcsclean: backupclean distclean
 			$$dir/.dirstamp; \
 	done
 
-check-local:
-	$(MAKE) $(AM_MAKEFLAGS) -C libtest
-	$(MAKE) $(AM_MAKEFLAGS) -C tests check
-
 check-valgrind:
 	@if test -z "$(VALGRIND)"; then \
 	    echo "valgrind not found; install it to use this target" >&2; \
@@ -55,10 +49,6 @@ check-valgrind:
 
 .tarball-version:
 	echo "@VERSION@" > .tarball-version
-
-clean-local:
-	$(MAKE) $(AM_MAKEFLAGS) -C libtest clean || true
-	$(MAKE) $(AM_MAKEFLAGS) -C tests clean || true
 
 distclean-local:
 	rm -f .tarball-version

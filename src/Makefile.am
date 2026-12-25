@@ -1,1 +1,2 @@
-SUBDIRS = core utils event log hash progs
+bin_PROGRAMS = freehttpd
+freehttpd_SOURCES = main.c

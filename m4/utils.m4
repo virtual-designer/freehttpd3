@@ -1,3 +1,5 @@
+dnl                          -*- autoconf -*-
+
 AC_DEFUN([NETWORK_FETCH], [
     code=0
 

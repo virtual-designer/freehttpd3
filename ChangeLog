@@ -1,3 +1,17 @@
+18-09-2026  Ar Rakin <rakinar2@osndevs.org>
+
+     [*] feat(xio): xpoll backend [incomplete]
+         
+         Signed-off-by: Ar Rakin <rakinar2@osndevs.org>
+         
+
+16-09-2026  Conventional Release Action <rakinar2@onesoftnet.eu.org>
+
+     [*] release: v3.35.0 [skip ci]
+         
+         Signed-off-by: Conventional Release Action <rakinar2@onesoftnet.eu.org>
+         
+
 16-09-2026  Ar Rakin <rakinar2@onesoftnet.eu.org>
 
      [*] fix: darwin build issues
