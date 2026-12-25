@@ -1,3 +1,10 @@
+25-12-2026  Ar Rakin <rakinar2@osndevs.org>
+
+     [*] refactor: rewrite from scratch
+         
+         Signed-off-by: Ar Rakin <rakinar2@osndevs.org>
+         
+
 18-09-2026  Ar Rakin <rakinar2@osndevs.org>
 
      [*] feat(xio): xpoll backend [incomplete]
